@@ -199,3 +199,58 @@ summary,.topics a{gap:.95rem}.tagicon{width:2.8rem}.tagicon .i{width:1.45rem;hei
   .head-actions .btn{padding-inline:.6rem;font-size:.85rem}
   .navrow{gap:.3rem}
 }
+
+/* Team */
+.team-link{font-weight:700;font-size:1rem;padding-block:.65rem}
+.team-lead{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:auto auto;column-gap:6vw;align-items:center}
+.team-heading{align-self:end;padding-top:clamp(3.2rem,5.2vw,5.5rem)}
+.team-heading h2{font-size:clamp(3rem,5.4vw,5.3rem);letter-spacing:-.05em}
+.team-role{color:var(--pine);font-weight:700;line-height:1.32;margin-top:.68rem;font-size:1.125rem}
+.team-heading .team-role{font-size:clamp(1.18rem,1.7vw,1.55rem)}
+.team-bio{align-self:start;margin-top:1.6rem;padding-bottom:clamp(3.2rem,5.2vw,5.5rem)}
+.team-portrait{display:block;align-self:end;justify-self:center;grid-area:1/2/3/3;object-fit:cover;object-position:center 33%;width:100%;height:auto;aspect-ratio: .96}
+.team-officers{display:grid;grid-template-columns:1fr 1fr;padding-block:clamp(3rem,5.5vw,5.25rem)}
+.team-officers article{padding-right:clamp(2rem,5vw,5rem)}
+.team-officers article+article{padding:0 0 0 clamp(2rem,5vw,5rem);border-left:1px solid #dacfae}
+.team-officers h2{font-size:clamp(2.1rem,2.85vw,2.8rem)}
+.officer-info{display:flex;gap:clamp(1.25rem,2vw,2rem);align-items:center;margin-bottom:1.5rem}
+.officer-image{flex:none;width:clamp(6rem,9.5vw,8.5rem);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;object-position:center 30%}
+.monogram{display:grid;place-items:center;background:var(--pine);color:var(--paper);font-size:clamp(2rem,3.25vw,3rem);font-weight:700;letter-spacing:-.045em}
+.team-officers .team-role{font-size:1.075rem;text-wrap:balance;color:var(--sub);font-weight:400}
+.team-officers article>p{margin-top:0}
+.team-officers p:not(.team-role){max-width:49ch}
+@media(min-width:1041px) and (max-width:1200px){
+  .navrow{gap:1.75vw}.navrow nav{gap:1.65vw}.navrow .head-actions .btn{padding-inline:1.05rem}
+}
+@media(max-width:1040px){
+  .team-lead{column-gap:3vw;grid-template-columns:1.22fr 1fr}
+  .team-portrait{align-self:center;aspect-ratio:3/4}
+}
+@media(max-width:800px){
+  .team-lead{grid-template-columns:1fr .8fr;gap:1.5rem 3vw;padding-block:2.5rem}
+  .team-heading{padding:0;align-self:center}
+  .team-heading .kicker{margin-bottom:1rem}
+  .team-heading h2{font-size:clamp(2.15rem,7.45vw,3.7rem)}
+  .team-heading .team-role{font-size:1.075rem}
+  .team-portrait{grid-area:1/2/2/3;aspect-ratio: .98;border-radius:.55rem}
+  .team-bio{grid-column:1/-1;padding:0;margin:0}
+  .team-bio p{max-width:none}
+  .team-officers{grid-template-columns:1fr;padding-block:2.7rem;gap:2.6rem}
+  .team-officers article,.team-officers article+article{border:none;padding:0}
+  .officer-image{width:6.7rem}
+  .team-officers h2{font-size:2rem}
+}
+@media(max-width:520px){
+  .team-lead{grid-template-columns:1fr .94fr;gap:1.4rem .65rem;padding-block:2.3rem}
+  .team-portrait{aspect-ratio:.78}
+  .team-heading h2{font-size:clamp(1.9rem,9vw,2.8rem)}
+  .team-heading .team-role{font-size:1rem}
+  .team-heading .kicker{font-size:.8rem;gap:.55rem}
+  .team-heading .kicker:before{width:1.6rem}
+  .team-officers .team-role{font-size:1rem;margin-top:.45rem}
+  .team-officers h2{font-size:clamp(1.55rem,6.2vw,1.98rem)}
+  .officer-info{gap:1rem;margin-bottom:1.2rem}
+  .officer-image{width:clamp(4.5rem,21vw,6rem)}
+  .monogram{font-size:1.75rem}
+}
+@media print{.team-lead{display:block}.team-portrait{display:none}.team-officers{break-inside:avoid}}
