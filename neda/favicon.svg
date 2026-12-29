@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 200 200"
+   width="200"
+   height="200"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <clipPath
+       id="disc">
+      <circle
+         cx="100"
+         cy="100"
+         r="100"
+         id="circle1" />
+    </clipPath>
+  </defs>
+  <rect
+     x="0"
+     y="0"
+     width="200"
+     height="200"
+     fill="#FFCE12"
+     id="rect1" />
+  <path
+     transform="translate(0 0) scale(1)"
+     fill="#00494B"
+     fill-rule="evenodd"
+     d="M0 100a100 100 0 1 0 200 0a100 100 0 1 0 -200 0Z M8.96 119 A93 93 0 1 1 191.04 119 C165 112 171 100 157 96 L149 82 Q148 80 145 80 L40 81 Q36 81 35 84 L29 96 C20 101 22 105 10 119 Z M18 141 C58 119 82 137 109 141 C139 147 163 128 183 139 C160 138 142 157 107 151 C77 146 60 132 21 147 Z M30 160 C65 143 90 166 119 164 C139 164 151 157 172 157 C150 168 138 175 117 174 C88 174 68 156 34 164 Z"
+     id="path1" />
+</svg>
